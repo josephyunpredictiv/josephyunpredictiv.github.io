@@ -99,6 +99,7 @@
     padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--rule);
   }
+  h3 a, .pub-title a { color: inherit; }
   h3 {
     font-family: var(--serif);
     font-size: 1.25rem;
@@ -214,9 +215,9 @@
     <p class="role">Computational biology and clinical AI<br>Johns Hopkins University</p>
     <ul class="contact">
       <li><a href="mailto:jyun21@jh.edu">jyun21@jh.edu</a></li>
-      <li><a href="https://scholar.google.com/citations?user=uwlZ7jYAAAAJ&amp;hl=en">Google Scholar</a></li>
-      <li><a href="https://github.com/josephyunpredictiv">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/joseph-yun-597524299/">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=uwlZ7jYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+      <li><a href="https://github.com/josephyunpredictiv" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/joseph-yun-597524299/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
     </ul>
     <nav class="toc" aria-label="Sections">
       <ul>
@@ -243,7 +244,7 @@
           <h3>Research Staff</h3>
           <span class="when">Aug 2024 – present</span>
         </div>
-        <p class="where">Gill Lab, Johns Hopkins School of Nursing, Baltimore<br>Advisor: Prof. Jessica M. Gill</p>
+        <p class="where"><a href="https://nursing.jhu.edu/faculty-research/research/centers/precede-biomarkers-laboratory" target="_blank" rel="noopener noreferrer">PRECEDE Biomarkers Laboratory</a>, Johns Hopkins School of Nursing, Baltimore<br>Advisor: Prof. Jessica M. Gill</p>
         <ul>
           <li>Primary statistical analyst for the lab's biomarker studies: process raw Olink and RNA-seq data (FastQC, STAR, HTSeq) and run the statistical analysis (differential expression, GLM classifiers, cross-validation, ROC analysis) behind six co-authored papers, with collaborators leading clinical interpretation.</li>
           <li>Multi-omics analysis (proteomics, transcriptomics, whole-genome sequencing) to find blood biomarkers of traumatic brain injury, PTSD, white matter hyperintensities and cardiovascular risk.</li>
@@ -257,9 +258,9 @@
           <h3>AI Data Scientist</h3>
           <span class="when">Jun 2022 – present</span>
         </div>
-        <p class="where">Predictiv Care, Inc., Silicon Valley</p>
+        <p class="where"><a href="https://www.predictivcare.com" target="_blank" rel="noopener noreferrer">Predictiv Care, Inc.</a>, Silicon Valley</p>
         <ul>
-          <li>Built the backend of Dr. Twin AI, a multi-agent clinical AI with 21 organ-specific agents and retrieval-augmented generation on Google Cloud. It was a CES Innovation Awards 2026 Honoree and won Silver at the Edison Awards 2026.</li>
+          <li>Built the backend of <a href="https://www.ces.tech/ces-innovation-awards/2026/dr-twin-ai-a-gene-based-personalized-healthcare-ai-solution/" target="_blank" rel="noopener noreferrer">Dr. Twin AI</a>, a multi-agent clinical AI with 21 organ-specific agents and retrieval-augmented generation on Google Cloud. It was a CES Innovation Awards 2026 Honoree and won Silver at the Edison Awards 2026.</li>
           <li>Reduced LLM hallucination (HyperCLOVA X, ChatGPT) in a differential-diagnosis assistant with RAG, fine-tuning and prompt engineering.</li>
           <li>Designed a transformer that predicts blood test values over time, and a neural-network hypertension simulator that secured a B2B contract with the Korean Medical Institute.</li>
           <li>Built models for kidney donor–recipient compatibility from WGS mutations, polyp classification from mass spectrometry, CAR-NK sequence optimization, and triage (350,000+ records, 98.7% accuracy).</li>
@@ -271,7 +272,7 @@
           <h3>Undergraduate Researcher</h3>
           <span class="when">Jul 2024 – present</span>
         </div>
-        <p class="where">Ahn Lab, Department of Biomedical Engineering, Johns Hopkins University<br>Advisor: Prof. Eun Hyun Ahn</p>
+        <p class="where"><a href="https://ahnlab.bme.jhu.edu/team.html" target="_blank" rel="noopener noreferrer">Ahn Lab</a>, Department of Biomedical Engineering, Johns Hopkins University<br>Advisor: <a href="https://www.bme.jhu.edu/people/faculty/eun-hyun-ahn/" target="_blank" rel="noopener noreferrer">Prof. Eun Hyun Ahn</a></p>
         <ul>
           <li>Analyzed gene expression in cells flown to space; modeled somatic mutations from RNA-seq with AlphaFold2 and NAMD molecular dynamics.</li>
         </ul>
@@ -283,7 +284,7 @@
 
       <article class="entry">
         <div class="entry-head">
-          <h3>Dr. George H. Sack Jr.</h3>
+          <h3><a href="https://profiles.hopkinsmedicine.org/provider/George+Sack/3183442" target="_blank" rel="noopener noreferrer">Dr. George H. Sack Jr.</a></h3>
           <span class="when">Jul 2024 – present</span>
         </div>
         <p class="where">Johns Hopkins School of Medicine</p>
@@ -294,7 +295,7 @@
 
       <article class="entry">
         <div class="entry-head">
-          <h3>Prof. Man Kyo Chung</h3>
+          <h3><a href="https://www.dental.umaryland.edu/neuralpain/faculty-and-staff/dr-chung/" target="_blank" rel="noopener noreferrer">Prof. Man Kyo Chung</a></h3>
           <span class="when">Jun 2025 – present</span>
         </div>
         <p class="where">University of Maryland</p>
@@ -317,23 +318,23 @@
 
     <section id="publications" aria-labelledby="h-pubs">
       <h2 id="h-pubs">Publications</h2>
-      <p class="note">On these papers I processed the raw data (Olink proteomics; RNA-seq from FASTQ through FastQC, STAR alignment and HTSeq counts) and performed the primary statistical analysis and modeling. First authors led clinical interpretation. Papers where my role differed are noted. Citation counts are on <a href="https://scholar.google.com/citations?user=uwlZ7jYAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+      <p class="note">On these papers I processed the raw data (Olink proteomics; RNA-seq from FASTQ through FastQC, STAR alignment and HTSeq counts) and performed the primary statistical analysis and modeling. First authors led clinical interpretation. Papers where my role differed are noted. Citation counts are on <a href="https://scholar.google.com/citations?user=uwlZ7jYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
 
       <ol class="pubs">
         <li>
           <span class="pub-title">A discovery plasma proteome signature in military personnel with chronic PTSD symptoms</span>
           <span class="authors">Lim A, Robey C, Kenney K, Yun S, <b>Yun J</b>, Alice J, Dark H, Gill JM, Lippa SM</span>
-          <span class="venue"><cite>Frontiers in Psychiatry</cite> 17, 1898600 (2026) <a href="https://doi.org/10.3389/fpsyt.2026.1898600">DOI</a></span>
+          <span class="venue"><cite>Frontiers in Psychiatry</cite> 17, 1898600 (2026) <a href="https://doi.org/10.3389/fpsyt.2026.1898600" target="_blank" rel="noopener noreferrer">DOI</a></span>
         </li>
         <li>
           <span class="pub-title">A discovery protein panel for brain predicted age discordance using MRI in neurologically healthy individuals</span>
           <span class="authors">Gill JM, Lim A, Esopenko C, Yun S, <b>Yun J</b>, Dark HE, Alice J, Kenney K, Hentig J, Pugh MJ, Walker WC, Cifu D, de Souza NL, Dennis EL, Wilde EA</span>
-          <span class="venue"><cite>Frontiers in Cell and Developmental Biology</cite> 14, 1833866 (2026) <a href="https://doi.org/10.3389/fcell.2026.1833866">DOI</a></span>
+          <span class="venue"><cite>Frontiers in Cell and Developmental Biology</cite> 14, 1833866 (2026) <a href="https://doi.org/10.3389/fcell.2026.1833866" target="_blank" rel="noopener noreferrer">DOI</a></span>
         </li>
         <li>
           <span class="pub-title">A discovery of protein panels and pathways related to persisting post-concussion symptom domains in adolescents</span>
           <span class="authors">Lim A, Dennis E, Bickart K, Edwards K, Yun S, <b>Yun J</b>, Wagner C, Alice J, Miles C, Chrisman S, Vaughan C, Cullum C, LoBue C, Popoli D, Cook L, Gioia G, Rivara F, Giza C, Bazarian J, Gill J</span>
-          <span class="venue"><cite>Scientific Reports</cite> (2026) <a href="https://doi.org/10.1038/s41598-026-77650-y">DOI</a></span>
+          <span class="venue"><cite>Scientific Reports</cite> (2026) <a href="https://doi.org/10.1038/s41598-026-77650-y" target="_blank" rel="noopener noreferrer">DOI</a></span>
         </li>
         <li>
           <span class="pub-title">Exploratory proteomic biomarker combinations associated with post-concussion symptoms following a concussion in adolescents</span>
@@ -343,24 +344,24 @@
         <li>
           <span class="pub-title">Transcriptomic insights into the co-occurring psychological symptoms and cardiovascular risks among military service members and veterans with mild traumatic brain injury: A LIMBIC-CENC study</span>
           <span class="authors">Lim A, <b>Yun J</b>, Yun S, Koirala B, Gill J</span>
-          <span class="venue"><cite>Brain, Behavior, &amp; Immunity – Health</cite> 53, 101209 (2026) <a href="https://doi.org/10.1016/j.bbih.2026.101209">DOI</a></span>
+          <span class="venue"><cite>Brain, Behavior, &amp; Immunity – Health</cite> 53, 101209 (2026) <a href="https://doi.org/10.1016/j.bbih.2026.101209" target="_blank" rel="noopener noreferrer">DOI</a></span>
           <span class="role-note">My role: built the RNA-seq processing pipeline (FASTQ to counts) and ran the initial DESeq2 analyses; trained the first author, who led the downstream analysis.</span>
         </li>
         <li>
           <span class="pub-title">Serum Amyloid A (SAA) induces transcription affecting inflammation</span>
           <span class="authors">Sack GH Jr, <b>Yun J</b>, Talbot CC Jr, Sethi J</span>
-          <span class="venue"><cite>PLoS ONE</cite> 21(2), e0341858 (2026) <a href="https://doi.org/10.1371/journal.pone.0341858">DOI</a></span>
+          <span class="venue"><cite>PLoS ONE</cite> 21(2), e0341858 (2026) <a href="https://doi.org/10.1371/journal.pone.0341858" target="_blank" rel="noopener noreferrer">DOI</a></span>
           <span class="role-note">My role: sole data analyst (RNA-seq processing and all statistical analysis).</span>
         </li>
         <li>
           <span class="pub-title">Association of Marshall CT scores with GFAP, UCH-L1, Tau, NfL, and p-Tau231 after traumatic brain injury</span>
           <span class="authors">Edwards KA, Alice J, Day M, <b>Yun J</b>, Yun S, Dark HE, Gabor L, Gill JM</span>
-          <span class="venue"><cite>International Journal of Molecular Sciences</cite> 26(24), 11765 (2025) <a href="https://doi.org/10.3390/ijms262411765">DOI</a></span>
+          <span class="venue"><cite>International Journal of Molecular Sciences</cite> 26(24), 11765 (2025) <a href="https://doi.org/10.3390/ijms262411765" target="_blank" rel="noopener noreferrer">DOI</a></span>
         </li>
         <li>
           <span class="pub-title">Impact of aging and a high-fat diet on adipose-tissue-derived extracellular vesicle miRNA profiles in mice</span>
           <span class="authors">Cho YE, Chen S, Crouch K, <b>Yun J</b>, Klingelhutz A</span>
-          <span class="venue"><cite>Biomedicines</cite> 12(1), 100 (2024) <a href="https://doi.org/10.3390/biomedicines12010100">DOI</a></span>
+          <span class="venue"><cite>Biomedicines</cite> 12(1), 100 (2024) <a href="https://doi.org/10.3390/biomedicines12010100" target="_blank" rel="noopener noreferrer">DOI</a></span>
         </li>
       </ol>
 
@@ -369,7 +370,7 @@
         <li>
           <span class="pub-title">W3ID: A quantum computing-secure digital identity system redefining standards for Web3 and digital twins</span>
           <span class="sub"><b>Yun J</b>, Lifton E, Lee E, Yun Y, Song A, Lee J, Jimenez-Bert C, Song B, Lee Y, Seo A, Yun S</span>
-          <span class="sub"><cite>arXiv</cite>:2501.09802 (2025) <a href="https://arxiv.org/abs/2501.09802">arXiv</a></span>
+          <span class="sub"><cite>arXiv</cite>:2501.09802 (2025) <a href="https://arxiv.org/abs/2501.09802" target="_blank" rel="noopener noreferrer">arXiv</a></span>
         </li>
       </ul>
 
@@ -406,15 +407,15 @@
       <h2 id="h-awards">Honors and awards</h2>
       <ul class="plain">
         <li>
-          <span class="pub-title">Edison Awards 2026, Silver</span>
+          <span class="pub-title"><a href="https://edisonawards.com/finalist/dr-twin-ai/" target="_blank" rel="noopener noreferrer">Edison Awards 2026, Silver</a></span>
           <span class="sub">Health, Medical &amp; Biotech, for Dr. Twin AI (Predictiv Care). Backend AI engineer.</span>
         </li>
         <li>
-          <span class="pub-title">CES Innovation Awards 2026 Honoree</span>
+          <span class="pub-title"><a href="https://www.ces.tech/ces-innovation-awards/2026/dr-twin-ai-a-gene-based-personalized-healthcare-ai-solution/" target="_blank" rel="noopener noreferrer">CES Innovation Awards 2026 Honoree</a></span>
           <span class="sub">Dr. Twin AI (Predictiv Care). Backend AI engineer.</span>
         </li>
         <li>
-          <span class="pub-title">Bronze medal, CAFA 5 Protein Function Prediction</span>
+          <span class="pub-title">Bronze medal, <a href="https://www.kaggle.com/competitions/cafa-5-protein-function-prediction" target="_blank" rel="noopener noreferrer">CAFA 5 Protein Function Prediction</a></span>
           <span class="sub">Kaggle, 2023. Predicted protein function from amino acid sequence.</span>
         </li>
       </ul>
@@ -425,11 +426,11 @@
       <ul class="plain">
         <li>
           <span class="pub-title">PRIDE, as submitter</span>
-          <span class="sub"><a href="https://www.ebi.ac.uk/pride/archive/projects/PAD000055">PAD000055</a>, <a href="https://www.omicsdi.org/dataset/pride/PAD000053">PAD000053</a>, <a href="https://www.omicsdi.org/dataset/pride/PAD000050">PAD000050</a>: Olink plasma proteomics for the PTSD, adolescent concussion and brain-age studies (2026).</span>
+          <span class="sub"><a href="https://www.ebi.ac.uk/pride/archive/projects/PAD000055" target="_blank" rel="noopener noreferrer">PAD000055</a>, <a href="https://www.omicsdi.org/dataset/pride/PAD000053" target="_blank" rel="noopener noreferrer">PAD000053</a>, <a href="https://www.omicsdi.org/dataset/pride/PAD000050" target="_blank" rel="noopener noreferrer">PAD000050</a>: Olink plasma proteomics for the PTSD, adolescent concussion and brain-age studies (2026).</span>
         </li>
         <li>
           <span class="pub-title">NCBI GEO</span>
-          <span class="sub"><a href="https://www.omicsdi.org/dataset/geo/GSE306801">GSE306801</a>, <a href="https://www.omicsdi.org/dataset/geo/GSE306974">GSE306974</a>: RNA-seq of SAA-treated HEK293 cells and enteroids (2025–2026).</span>
+          <span class="sub"><a href="https://www.omicsdi.org/dataset/geo/GSE306801" target="_blank" rel="noopener noreferrer">GSE306801</a>, <a href="https://www.omicsdi.org/dataset/geo/GSE306974" target="_blank" rel="noopener noreferrer">GSE306974</a>: RNA-seq of SAA-treated HEK293 cells and enteroids (2025–2026).</span>
         </li>
         <li>
           <span class="pub-title">Personalized drug recommender</span>
