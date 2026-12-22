@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://josephyunpredictiv.github.io/sitemap.xml
